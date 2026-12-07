@@ -2,97 +2,96 @@
 # Copyright (C) 2003, 2004, 2006 Free Software Foundation, Inc.
 #
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2006.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: privacy\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:55+0000\n"
-"PO-Revision-Date: 2006-10-01 21:31+0000\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-12-06 17:06+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.4\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Mashrab Quvatov"
+msgstr "Mashrab Quvatov, Mirzobek Idiyev"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "kmashrab@uni-bremen.de"
+msgstr "kmashrab@uni-bremen.de, idiyevmh@gmail.com"
 
 #: main.cpp:25
 #, kde-format
 msgid "Sweeper"
-msgstr ""
+msgstr "Sweeper"
 
 #: main.cpp:27
 #, kde-format
 msgid "Helps clean unwanted traces the user leaves on the system."
 msgstr ""
+"Foydalanuvçi tizimda qoldiradigan keraksiz izlarni tozalaşga yordam beradi."
 
 #: main.cpp:29
-#, fuzzy, kde-format
-#| msgid "(c) 2003 Ralf Hoelzer"
+#, kde-format
 msgid "© 2003-2005, Ralf Hoelzer"
-msgstr "(C) 2003, Ralf Xoʻlser (Ralf Hoelzer)"
+msgstr "© 2003-2005, Ralf Hoelzer"
 
 #: main.cpp:33
-#, fuzzy, kde-format
-#| msgid "(c) 2003 Ralf Hoelzer"
+#, kde-format
 msgid "Ralf Hoelzer"
-msgstr "(C) 2003, Ralf Xoʻlser (Ralf Hoelzer)"
+msgstr "Ralf Hoelzer"
 
 #: main.cpp:33
 #, kde-format
 msgid "Original author"
-msgstr ""
+msgstr "Asl muallif"
 
 #: main.cpp:34
 #, kde-format
 msgid "Brian S. Stephan"
-msgstr ""
+msgstr "Brian S. Stephan"
 
 #: main.cpp:34
 #, kde-format
 msgid "Maintainer"
-msgstr ""
+msgstr "Taʼminotçi"
 
 #: main.cpp:35
 #, kde-format
 msgid "Benjamin Meyer"
-msgstr ""
+msgstr "Benjamin Meyer"
 
 #: main.cpp:35 privacyfunctions.h:65
 #, kde-format
 msgid "Thumbnail Cache"
-msgstr "Miniatyura uchun kesh"
+msgstr "Miniatyura keşi"
 
 #: main.cpp:43
 #, kde-format
 msgid "Sweeps without user interaction"
-msgstr ""
+msgstr "Foydalanuvçi aralaşuvisiz tozalaydi"
 
 #: privacyfunctions.cpp:44 privacyfunctions.cpp:53 privacyfunctions.cpp:62
 #, kde-format
 msgid "A thumbnail could not be removed."
-msgstr ""
+msgstr "Miniatyurani olib taşlab bölmadi."
 
 #: privacyfunctions.cpp:131
 #, kde-format
 msgid "The file exists but could not be removed."
-msgstr ""
+msgstr "Fayl mavjud, ammo uni olib taşlab bölmadi."
 
 #: privacyfunctions.cpp:210
 #, kde-format
 msgid "A favicon could not be removed."
-msgstr ""
+msgstr "Sayt nişonçasini (favicon) olib taşlab bölmadi."
 
 #: privacyfunctions.h:22
 #, kde-format
@@ -102,34 +101,32 @@ msgstr "Kukilar"
 #: privacyfunctions.h:22
 #, kde-format
 msgid "Clears all stored cookies set by websites"
-msgstr "Hamma saqlangan kukilarni tozalash"
+msgstr "Veb-saytlar örnatgan barça saqlangan kukilarni tozalaydi"
 
 #: privacyfunctions.h:37
-#, fuzzy, kde-format
-#| msgid "Cookies"
+#, kde-format
 msgid "Cookie Policies"
-msgstr "Kukilar"
+msgstr "Kuki qoidalari"
 
 #: privacyfunctions.h:37
-#, fuzzy, kde-format
-#| msgid "Clears the history of visited websites"
+#, kde-format
 msgid "Clears the cookie policies for all visited websites"
-msgstr "Koʻrilgan veb-saytlar tarixini tozalash"
+msgstr "Kirilgan barça veb-saytlar uçun kuki qoidalarini tozalaydi"
 
 #: privacyfunctions.h:51
 #, kde-format
 msgid "Saved Clipboard Contents"
-msgstr ""
+msgstr "Saqlangan almaşuv buferi tarkibi"
 
 #: privacyfunctions.h:51
 #, kde-format
 msgid "Clears the clipboard contents stored by Klipper"
-msgstr ""
+msgstr "Klipper tomonidan saqlangan almaşuv buferi tarkibini tozalaydi"
 
 #: privacyfunctions.h:65
 #, kde-format
 msgid "Clears all cached thumbnails"
-msgstr "Keshdagi hamma miniatyuralarni oʻchirish"
+msgstr "Keşdagi hamma miniatyuralarni tozalaydi"
 
 #: privacyfunctions.h:79
 #, kde-format
@@ -142,98 +139,95 @@ msgid ""
 "Clears the history of commands run through the Run Command tool on the "
 "desktop"
 msgstr ""
-"Buyruqni bajarish vositasi yordamida bajarilgan buyruqlar tarixini tozalash"
+"Iş stolidagi Buyruqni bajariş vositasi orqali bajarilgan buyruqlar tarixini "
+"tozalaydi"
 
 #: privacyfunctions.h:93
 #, kde-format
 msgid "Form Completion Entries"
-msgstr ""
+msgstr "Şakl töldiriş yozuvlari"
 
 #: privacyfunctions.h:93
 #, kde-format
 msgid "Clears values which were entered into forms on websites"
-msgstr "Veb-saytlardagi shakillarga kiritilgan qiymatlarni tozalash"
+msgstr "Veb-saytlardagi şakllarga kiritilgan qiymatlarni tozalaydi"
 
 #: privacyfunctions.h:107
 #, kde-format
 msgid "Web History"
-msgstr "Vebning tarixi"
+msgstr "Veb-tarix"
 
 #: privacyfunctions.h:107
 #, kde-format
 msgid "Clears the history of visited websites"
-msgstr "Koʻrilgan veb-saytlar tarixini tozalash"
+msgstr "Kirilgan veb-saytlar tarixini tozalaydi"
 
 #: privacyfunctions.h:121
 #, kde-format
 msgid "Web Cache"
-msgstr "Vebning keshi"
+msgstr "Veb-keş"
 
 #: privacyfunctions.h:121
 #, kde-format
 msgid "Clears the temporary cache of websites visited"
-msgstr "Koʻrilgan veb-saytlar keshini tozalash"
+msgstr "Kirilgan veb-saytlarning vaqtinçalik keşini tozalaydi"
 
 #: privacyfunctions.h:135
 #, kde-format
 msgid "Recent Documents"
-msgstr "Yaqinda ochilgan hujjatlar"
+msgstr "Sönggi hujjatlar"
 
 #: privacyfunctions.h:135
 #, kde-format
 msgid ""
 "Clears the list of recently used documents from the KDE applications menu"
-msgstr "Yaqinda ochilgan hujjatlar roʻyxatini tozalash"
+msgstr ""
+"KDE ilovalar menyusidan sönggi işlatilgan hujjatlar röyxatini tozalaydi"
 
 #: privacyfunctions.h:149
 #, kde-format
 msgid "Favorite Icons"
-msgstr ""
+msgstr "Tanlangan nişonçalar"
 
 #: privacyfunctions.h:149
-#, fuzzy, kde-format
-#| msgid "Clears the history of visited websites"
+#, kde-format
 msgid "Clears the FavIcons cached from visited websites"
-msgstr "Koʻrilgan veb-saytlar tarixini tozalash"
+msgstr "Kirilgan veb-saytlardan keşlangan FavIcon nişonçalarini tozalaydi"
 
 #: privacyfunctions.h:163
 #, kde-format
 msgid "Recent Applications"
-msgstr ""
+msgstr "Sönggi ilovalar"
 
 #: privacyfunctions.h:163
-#, fuzzy, kde-format
-#| msgid ""
-#| "Clears the list of recently used documents from the KDE applications menu"
+#, kde-format
 msgid "Clears the list of recently used applications from KDE menu"
-msgstr "Yaqinda ochilgan hujjatlar roʻyxatini tozalash"
+msgstr "KDE menyusidan sönggi işlatilgan ilovalar röyxatini tozalaydi"
 
 #: sweeper.cpp:22
-#, fuzzy, kde-format
-#| msgid "General"
+#, kde-format
 msgctxt "General system content"
 msgid "General"
 msgstr "Umumiy"
 
 #: sweeper.cpp:23
-#, fuzzy, kde-format
-#| msgid "Web Browsing"
+#, kde-format
 msgctxt "Web browsing content"
 msgid "Web Browsing"
-msgstr "Internet"
+msgstr "Veb-sahifalarni köriş"
 
 #: sweeper.cpp:100
 #, kde-format
 msgid ""
 "You are deleting data that is potentially valuable to you. Are you sure?"
 msgstr ""
-"Sizga kerak boʻlishi mumkin boʻlgan maʼlumot oʻchirilmoqda. Davom etishga "
-"ishonchingiz komilmi?"
+"Sizga kerak bölişi mumkin bölgan maʼlumotlarni öçirmoqdasiz. Işonçingiz "
+"komilmi?"
 
 #: sweeper.cpp:107
 #, kde-format
 msgid "Starting cleanup..."
-msgstr "Tozalash boshlanmoqda..."
+msgstr "Tozalaş boşlanmoqda..."
 
 #: sweeper.cpp:111
 #, kde-format
@@ -241,14 +235,14 @@ msgid "Clearing %1..."
 msgstr "%1 tozalanmoqda..."
 
 #: sweeper.cpp:116
-#, fuzzy, kde-format
+#, kde-format
 msgid "Clearing of %1 failed: %2"
-msgstr "%1'ni tozalash muvaffaqiyatsiz tugadi"
+msgstr "%1 ni tozalaş amalga oşmadi: %2"
 
 #: sweeper.cpp:122
 #, kde-format
 msgid "Clean up finished."
-msgstr "Tozalash tugadi."
+msgstr "Tozalaş tugadi."
 
 #. i18n: ectx: property (whatsThis), widget (QTreeWidget, privacyListView)
 #: sweeperdialog.ui:27
@@ -257,12 +251,14 @@ msgid ""
 "Check all cleanup actions you would like to perform. These will be executed "
 "by pressing the button below."
 msgstr ""
+"Bajarmoqçi bölgan barça tozalaş amallarini belgilang. Ular quyidagi tugma "
+"bosilganda bajariladi."
 
 #. i18n: ectx: property (text), widget (QTreeWidget, privacyListView)
 #: sweeperdialog.ui:37
 #, kde-format
 msgid "Privacy Settings"
-msgstr "Shaxsiy maʼlumot moslamalari"
+msgstr "Maxfiylik sozlamalari"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, privacyListView)
 #: sweeperdialog.ui:42
@@ -272,69 +268,24 @@ msgstr "Taʼrifi"
 
 #. i18n: ectx: property (text), widget (QPushButton, selectAllButton)
 #: sweeperdialog.ui:58
-#, fuzzy, kde-format
+#, kde-format
 msgid "Select &All"
-msgstr "Hech qaysi"
+msgstr "&Hammasini tanlaş"
 
 #. i18n: ectx: property (text), widget (QPushButton, selectNoneButton)
 #: sweeperdialog.ui:65
-#, fuzzy, kde-format
+#, kde-format
 msgid "Select &None"
-msgstr "Hech qaysi"
+msgstr "Heç &birini tanlamaslik"
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, cleanupButton)
 #: sweeperdialog.ui:88
 #, kde-format
 msgid "Immediately performs the cleanup actions selected above"
-msgstr ""
+msgstr "Yuqorida tanlangan tozalaş amallarini darhol bajaradi"
 
 #. i18n: ectx: property (text), widget (QPushButton, cleanupButton)
 #: sweeperdialog.ui:91
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Clean Up"
-msgstr "Tozalash"
-
-#~ msgid "Low"
-#~ msgstr "Past"
-
-#~ msgid "Medium"
-#~ msgstr "Oʻrtacha"
-
-#~ msgid "High"
-#~ msgstr "Yuqori"
-
-#~ msgid "Custom"
-#~ msgstr "Boshqasi"
-
-#~ msgid "Financial Information"
-#~ msgstr "Moliyaga oid maʼlumot"
-
-#~ msgid "Health Information"
-#~ msgstr "Sogʻliqqa oid maʼlumot"
-
-#~ msgid "Personal Information"
-#~ msgstr "Shaxsiy maʼlumot"
-
-#~ msgid "Via telephone"
-#~ msgstr "Telefon orqali"
-
-#~ msgid "Via mail"
-#~ msgstr "Xat orqali"
-
-#~ msgid "Via email"
-#~ msgstr "Elektron xat orqali"
-
-#~ msgid "Quick Start Menu"
-#~ msgstr "Tez ishga tushirish menyusi"
-
-#~ msgid "Clears the entries from the list of recently started applications"
-#~ msgstr "Yaqinda ishlatilgan dasturlar roʻyxatini tozalash"
-
-#~ msgid "kcm_privacy"
-#~ msgstr "kcm_privacy"
-
-#~ msgid "KDE Privacy Control Module"
-#~ msgstr "Shaxsiy maʼlumot uchun boshqaruv moduli"
-
-#~ msgid "Privacy"
-#~ msgstr "Shaxsiy maʼlumot"
+msgstr "&Tozalaş"
