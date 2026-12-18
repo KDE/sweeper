@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: sweeper\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:55+0000\n"
-"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -31,7 +31,7 @@ msgstr "Rihards Priedītis, Toms Trasūns"
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "RPrieditis@inbox.lv, toms.trasuns@posteo.net"
+msgstr "rprieditis@gmail.com, toms.trasuns@posteo.net"
 
 #: main.cpp:25
 #, kde-format
@@ -235,12 +235,12 @@ msgstr "Uzkopšanas sākšana..."
 #: sweeper.cpp:111
 #, kde-format
 msgid "Clearing %1..."
-msgstr "%1 attīrīšana..."
+msgstr "%1 notīrīšana..."
 
 #: sweeper.cpp:116
 #, kde-format
 msgid "Clearing of %1 failed: %2"
-msgstr "Neizdevās attīrīt %1: %2"
+msgstr "Neizdevās notīrīt %1: %2"
 
 #: sweeper.cpp:122
 #, kde-format
